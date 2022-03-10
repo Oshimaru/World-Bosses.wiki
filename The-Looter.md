@@ -1,4 +1,4 @@
-                                                               **LORE**
+                                                            **LORE**
 There was once a Wealthy Merchant, He made his fortune by trading rare emeralds
 to villagers from distant lands.One fine day on his journeys he was greeted by a strange and eerie sound coming from the valleys in front of him.
 
